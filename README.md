@@ -14,6 +14,16 @@ Copy the `api-contract-blueprint` directory into your agent host’s skills dire
 
 Give the agent the current contract and a known consumer or deployed version when available. Ask for a design, a patch, or an evidence-based review; the skill adjusts the output to match.
 
+## Blueprint collection
+
+See the [Blueprint Skills catalog](https://github.com/happycloudwtf/codebase-blueprint/blob/main/BLUEPRINTS.md). Use this skill for consumer-visible semantics and compatibility; Event Architecture covers delivery and replay, Security covers trust and permissions, and Data Model covers persistence.
+
+## Design references
+
+- [Zalando RESTful API and Event Guidelines](https://opensource.zalando.com/restful-api-guidelines/) — consistent conventions and explicit consumer compatibility; adapt them to the project's existing conventions rather than copying the whole ruleset.
+- [OpenAPI](https://spec.openapis.org/oas/v3.2.0.html) and [RFC 9457](https://www.rfc-editor.org/rfc/rfc9457.html) — machine-readable HTTP contracts and structured errors. Use the OpenAPI version supported by the project toolchain.
+- [API Design Skills](https://github.com/he8um/api-design-skills) — inspiration for separate protocol-specific decisions under a shared review workflow.
+
 ## License
 
 [MIT](LICENSE).
